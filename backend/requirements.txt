@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pymongo
+google-genai
+feedparser
+beautifulsoup4
+requests
+python-dotenv
+groq
+pydantic
